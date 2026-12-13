@@ -33,3 +33,10 @@ Nilai akhir dihitung menggunakan bobot:
 - C: Nilai >= 65
 - D: Nilai >= 50
 - E: Nilai < 50
+
+### Struktur File
+
+- index.php: Halaman utama aplikasi dan pengolahan data.
+- koneksi.php: Menghubungkan aplikasi dengan database.
+- Mahasiswa.php: Class untuk mengelola data mahasiswa.
+- README.md: Dokumentasi aplikasi.
