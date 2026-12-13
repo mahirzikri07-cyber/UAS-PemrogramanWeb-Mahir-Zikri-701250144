@@ -40,3 +40,11 @@ Nilai akhir dihitung menggunakan bobot:
 - koneksi.php: Menghubungkan aplikasi dengan database.
 - Mahasiswa.php: Class untuk mengelola data mahasiswa.
 - README.md: Dokumentasi aplikasi.
+
+### Teknologi yang Digunakan
+
+- PHP untuk pemrograman aplikasi.
+- MySQL untuk penyimpanan database.
+- Bootstrap untuk tampilan antarmuka.
+- XAMPP sebagai server lokal.
+- Git dan GitHub untuk pengelolaan versi kode.
