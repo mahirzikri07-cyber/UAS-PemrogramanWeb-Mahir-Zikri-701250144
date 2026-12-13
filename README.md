@@ -19,3 +19,17 @@ Aplikasi ini dibuat untuk memenuhi tugas Ujian Akhir Semester Pemrograman Web.
 - MySQL
 - Bootstrap 5
 - Git dan GitHub
+
+### Perhitungan Nilai
+
+Nilai akhir dihitung menggunakan bobot:
+- Tugas: 30%
+- UTS: 30%
+- UAS: 40%
+
+### Kriteria Grade
+- A: Nilai >= 85
+- B: Nilai >= 75
+- C: Nilai >= 65
+- D: Nilai >= 50
+- E: Nilai < 50
